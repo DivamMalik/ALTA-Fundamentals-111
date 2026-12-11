@@ -125,5 +125,30 @@ ALTA-Fundamentals-111/
 ├── problem71.c                 # Problem 071: Minimum shipping capacity within D days.
 ├── problem72.c                 # Problem 072: Book allocation problem to minimize maximum pages.
 ├── problem73.c                 # Problem 073: Split array largest sum minimization.
+├── problem74.c                 # Problem 074: Insert a value into a sorted singly linked list.
+├── problem75.c                 # Problem 075: Find the value at the Nth position in a singly linked list.
+├── problem76.c                 # Problem 076: Print all linked-list values in reverse using recursion.
+├── problem77.c                 # Problem 077: Convert an integer array to a linked list and back.
+├── problem78.c                 # Problem 078: Implement push, pop, peek, and isEmpty using an array stack.
+├── problem79.c                 # Problem 079: Implement enqueue and dequeue using a circular array queue.
+├── problem80.c                 # Problem 080: Implement push, pop, peek, and isEmpty using a linked-list stack.
+├── problem81.c                 # Problem 081: Implement a fixed-size circular queue with front and rear checks.
+├── problem82.c                 # Problem 082: Convert an infix expression such as A+B*C into postfix notation.
+├── problem83.c                 # Problem 083: Reverse a stack using recursion without extra storage.
+├── problem84.c                 # Problem 084: Insert a node at the first available position in a binary tree.
+├── problem85.c                 # Problem 085: Traverse a binary tree root-left-right recursively and iteratively.
+├── problem86.c                 # Problem 086: Traverse a binary tree left-root-right recursively and iteratively.
+├── problem87.c                 # Problem 087: Traverse a binary tree left-right-root recursively and iteratively.
+├── problem88.c                 # Problem 088: Count the total number of nodes in a binary tree.
+├── problem89.c                 # Problem 089: Insert a value into the correct position in a binary search tree.
+├── problem90.c                 # Problem 090: Search for a value in a binary search tree.
+├── problem91.c                 # Problem 091: Represent an undirected graph using an adjacency list and matrix.
+├── problem92.c                 # Problem 092: Visit graph nodes in breadth-first search order.
+├── problem93.c                 # Problem 093: Visit graph nodes in depth-first search order.
+├── problem94.c                 # Problem 094: Check whether an undirected graph contains a cycle.
+├── problem95.c                 # Problem 095: Check whether a directed graph contains a cycle.
+├── problem96.c                 # Problem 096: Find a valid topological order for a directed acyclic graph.
+├── problem97.c                 # Problem 097: Find the shortest distance from one node to every other node.
+├── problem98.c                 # Problem 098: Solve the 0/1 knapsack problem using dynamic programming.
 └── README.md                   # Repository documentation and progress tracker
 # Subsequent solutions added sequentially
