@@ -4,7 +4,7 @@ ALTA Fundamentals 111 - DSA Sheet (Pre-APEX) - All the codes i used to solve my 
 
 ![Language](https://img.shields.io/badge/Language-C-00599C?logo=c&logoColor=white)
 ![Problems](https://img.shields.io/badge/Total%20Problems-111-orange)
-![Progress](https://img.shields.io/badge/Progress-100%20%2F%20111-brightgreen)
+![Progress](https://img.shields.io/badge/Progress-104%20%2F%20111-brightgreen)
 ![Curriculum](https://img.shields.io/badge/Track-Pre--APEX-blueviolet)
 
 A structured collection of low-level C implementations tackling the **ALTA Fundamentals 111** roadmap. This repository documents a continuous progression from core computational logic and procedural programming directly into fundamental Data Structures and Algorithms.
@@ -152,5 +152,9 @@ ALTA-Fundamentals-111/
 ├── problem98.c                 # Problem 098: Solve the 0/1 knapsack problem using dynamic programming.
 ├── problem99.c                 # Problem 098: Determine whether any subset of the array adds up exactly to the target.
 ├── problem100.c                # Problem 100: Find the maximum revenue obtainable by cutting the rod into pieces and selling them.
+├── problem101.c                # Problem 101: Find the length of the longest common substring.
+├── problem102.c                # Problem 102: Find the minimum cost path through a two-dimensional grid.
+├── problem103.c                # Problem 103: Compute Fibonacci numbers using recursion, memoization, and tabulation.
+├── problem104.c                # Problem 104: Determine whether a number is a power of two using bitwise operators.
 └── README.md                   # Repository documentation and progress tracker
 # Subsequent solutions added sequentially
