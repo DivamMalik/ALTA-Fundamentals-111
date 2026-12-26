@@ -4,7 +4,7 @@ ALTA Fundamentals 111 - DSA Sheet (Pre-APEX) - All the codes i used to solve my 
 
 ![Language](https://img.shields.io/badge/Language-C-00599C?logo=c&logoColor=white)
 ![Problems](https://img.shields.io/badge/Total%20Problems-111-orange)
-![Progress](https://img.shields.io/badge/Progress-105%20%2F%20111-brightgreen)
+![Progress](https://img.shields.io/badge/Progress-111%20%2F%20111-brightgreen)
 ![Curriculum](https://img.shields.io/badge/Track-Pre--APEX-blueviolet)
 
 A structured collection of low-level C implementations tackling the **ALTA Fundamentals 111** roadmap. This repository documents a continuous progression from core computational logic and procedural programming directly into fundamental Data Structures and Algorithms.
@@ -42,7 +42,7 @@ The **ALTA Fundamentals 111 (Pre-APEX)** curriculum is engineered to bridge the 
 | | **Trees & BSTs** | 84 – 90 | Pre/In/Post traversals (iterative & recursive), node counting, BST lookups |
 | | **Graph Theory** | 91 – 97 | Adjacency lists/matrices, BFS, DFS, cycle detection, Topological Sort, Dijkstra |
 | | **Dynamic Programming** | 98 – 103 | 0/1 Knapsack, Subset Sum, Rod Cutting, LCS, Cost path grids, Tabulation |
-| | **Bit Manipulation** | 104 – 108 | Bitwise tricks (`n & (n-1)`), XOR swapping, bitmasking, bit shifts |
+| | **Bit Manipulation** | 104 – 108 | Power-of-two checks, XOR swaps, left/right shifts, XOR range patterns, bitmasking |
 | | **Number Theory** | 109 – 111 | Euclidean GCD/LCM, Sieve of Eratosthenes, Modular Exponentiation |
 
 ---
@@ -150,12 +150,18 @@ ALTA-Fundamentals-111/
 ├── problem96.c                 # Problem 096: Find a valid topological order for a directed acyclic graph.
 ├── problem97.c                 # Problem 097: Find the shortest distance from one node to every other node.
 ├── problem98.c                 # Problem 098: Solve the 0/1 knapsack problem using dynamic programming.
-├── problem99.c                 # Problem 098: Determine whether any subset of the array adds up exactly to the target.
+├── problem99.c                 # Problem 099: Determine whether any subset of the array adds up exactly to the target.
 ├── problem100.c                # Problem 100: Find the maximum revenue obtainable by cutting the rod into pieces and selling them.
 ├── problem101.c                # Problem 101: Find the length of the longest common substring.
 ├── problem102.c                # Problem 102: Find the minimum cost path through a two-dimensional grid.
 ├── problem103.c                # Problem 103: Compute Fibonacci numbers using recursion, memoization, and tabulation.
 ├── problem104.c                # Problem 104: Determine whether a number is a power of two using bitwise operators.
 ├── problem105.c                # Problem 105: Swap two integer variables using only bitwise XOR (no temp variable, no arithmetic +/-).
+├── problem106.c                # Problem 106: Compute the left and right shift of an integer.
+├── problem107.c                # Problem 107: Find the XOR of all numbers from 1 to N using the cycle pattern.
+├── problem108.c                # Problem 108: Check whether the kth bit of an integer is set.
+├── problem109.c                # Problem 109: Find the GCD and LCM of two integers.
+├── problem110.c                # Problem 110: Print all prime numbers up to a given limit using the Sieve of Eratosthenes.
+├── problem111.c                # Problem 111: Compute modular exponentiation using binary exponentiation.
 └── README.md                   # Repository documentation and progress tracker
 # Subsequent solutions added sequentially
