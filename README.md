@@ -164,4 +164,4 @@ ALTA-Fundamentals-111/
 ├── problem110.c                # Problem 110: Print all prime numbers up to a given limit using the Sieve of Eratosthenes.
 ├── problem111.c                # Problem 111: Compute modular exponentiation using binary exponentiation.
 └── README.md                   # Repository documentation and progress tracker
-# Subsequent solutions added sequentially
+# Practice and repo is Completed.
